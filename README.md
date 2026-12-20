@@ -1,226 +1,167 @@
-<!--
-  RAJESH S | AI / ML DEVELOPER
-  GitHub Profile README
--->
+<!-- Rajesh S | GitHub profile README -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:020617,35:172554,70:1D4ED8,100:06B6D4&text=RAJESH%20S&fontColor=FFFFFF&fontSize=62&fontAlignY=42&desc=AI%2FML%20DEVELOPER%20%20%E2%80%A2%20%20GENERATIVE%20AI%20%20%E2%80%A2%20%20ECE&descSize=15&descAlignY=63&animation=fadeIn" alt="Rajesh S — AI/ML Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&text=RAJESH%20S&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=AI%2FML%20%7C%20GENERATIVE%20AI%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=68&descSize=16&animation=fadeIn&color=0:020617,45:172554,100:0891B2" width="100%" alt="Rajesh S — AI and software developer"/>
 
-<br/>
+<img src="https://github.com/rajeshs-dev.png" width="130" height="130" alt="Rajesh S GitHub profile picture"/>
 
-<a href="https://rajeshatdev.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/rajeshatdev"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/rajeshs-dev"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+# Rajesh S
+### AI/ML Developer · Generative AI Enthusiast · ECE Undergraduate
 
-<br/><br/>
+*Building intelligent solutions with AI and modern web technologies.*
 
-**Building intelligent products. Exploring emerging technology. Turning ideas into solutions.**
-
-<img src="https://komarev.com/ghpvc/?username=rajeshs-dev&label=PROFILE%20VIEWS&color=0891b2&style=flat-square" alt="Profile views"/>
+<a href="https://rajeshatdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/rajeshatdev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:"><img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Opportunities-16A34A?style=for-the-badge" alt="Open to opportunities"/></a>
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## About
 
-## <img src="https://img.shields.io/badge/01-ABOUT%20ME-1E3A8A?style=flat-square" alt="About me"/>
+I'm an Electronics and Communication Engineering undergraduate at **IFET College of Engineering** (2023–2029), interested in building practical products at the intersection of **Artificial Intelligence, software development, and embedded systems**.
 
-Hey! I'm **Rajesh S** — an Electronics and Communication Engineering undergraduate at **IFET College of Engineering**.
+- Exploring machine learning, Generative AI, LLM applications and AI agents.
+- Building web-based tools and workflow automation projects.
+- Strengthening Python, SQL, problem-solving and software engineering fundamentals.
+- Long-term direction: **AI-powered embedded systems**.
 
-I'm passionate about the intersection of **AI, software engineering, and embedded technology**. I enjoy learning by building practical applications and exploring how intelligent systems can solve real-world problems.
+## Current experience
 
-- 🎓 B.E. Electronics and Communication Engineering
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Generative AI, LLMs, RAG & AI agents
-- ⚡ AI-powered embedded systems
-- 🚀 Building, experimenting and improving
+**Generative AI Engineering Intern — SkillMe**  
+Remote internship focused on learning and building Generative AI applications with Python and LLM APIs.
 
-</td>
-<td width="42%" valign="middle" align="center">
-
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2B%20SOFTWARE-0E7490?style=for-the-badge" alt="Focus AI and software"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/LEARNING-MACHINE%20LEARNING-1D4ED8?style=for-the-badge" alt="Machine learning"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/EXPLORING-EMBEDDED%20AI-6D28D9?style=for-the-badge" alt="Embedded AI"/>
-
-</td>
-</tr>
-</table>
-
-## <img src="https://img.shields.io/badge/02-TECHNOLOGY%20STACK-0E7490?style=flat-square" alt="Technology stack"/>
+## Tech stack
 
 <div align="center">
 
-### PROGRAMMING & DEVELOPMENT
+<img src="https://skillicons.dev/icons?i=python,c,html,css,js,react,nextjs,nodejs,git,github,vscode,supabase,vercel&theme=dark&perline=7" alt="Technology stack"/>
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark&perline=7" alt="Programming and development tools"/>
+<br/>
 
-### AI, DATA & PLATFORMS
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/REST%20APIs-0F766E?style=flat-square" alt="REST APIs"/>
 
 </div>
 
-## <img src="https://img.shields.io/badge/03-SELECTED%20PROJECTS-1E3A8A?style=flat-square" alt="Selected projects"/>
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🤖 StudyMate</h3>
-<strong>AI Study Assistant</strong>
+### 🧠 StudyMate — AI Study Assistant
 
-A terminal-based study chatbot powered by the Google Gemini API.
+A Python terminal chatbot built with the Google Gemini API.
 
-- Subject-focused study conversations
-- Environment-based API key management
-- Basic network and API error handling
+- LLM API integration
+- Environment-based secret management with `.env`
+- Graceful handling of network and API errors
 
-<br/>
+**Stack:** Python · Gemini API · python-dotenv
 
-<strong>BUILT WITH</strong><br/>
-<code>Python</code> <code>Gemini API</code> <code>python-dotenv</code>
-
-<br/><br/>
-
-<a href="https://github.com/rajeshs-dev/chatbot"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore StudyMate"/></a>
+<a href="https://github.com/rajeshs-dev/chatbot">View repository →</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🏢 IFET Maintenance</h3>
-<strong>Maintenance Management System</strong>
+### 🏫 IFET Indent Management System
 
-A web-based workflow system for managing maintenance requests and coordinating approvals.
+An intelligent indent, inventory and resource allocation workflow for institutional use.
 
-- Role-based approval workflow
-- Request and task assignment tracking
-- Notifications and audit tracking
+- Staff indent submission and approval workflow
+- Inventory and stock management
+- Role-based access and reporting
 
-<br/>
+**Stack:** Next.js · Supabase · PostgreSQL
 
-<strong>BUILT WITH</strong><br/>
-<code>Supabase</code> <code>PostgreSQL</code> <code>Web</code>
-
-<br/><br/>
-
-<a href="https://github.com/rajeshs-dev/ifetmaintanancesystem"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore IFET Maintenance"/></a>
+<a href="https://ifetindentcollege.vercel.app">Open live application →</a>
 
 </td>
 </tr>
-</table>
-
-## <img src="https://img.shields.io/badge/04-LEARNING%20JOURNEY-0E7490?style=flat-square" alt="Learning journey"/>
-
-<div align="center">
-
-<table>
 <tr>
-<td align="center" width="25%">
+<td width="50%" valign="top">
 
-**01**
+### ✨ Jello AI Tools
 
-<br/>
+A browser-based AI and productivity tools discovery platform.
 
-<img src="https://img.shields.io/badge/PYTHON-2563EB?style=flat-square" alt="Python"/>
+- Search and browse a large tools catalogue
+- Category-based tool discovery
+- Browser-first file utilities and workflows
 
-Programming & problem solving
+**Stack:** React · Vercel
 
-</td>
-<td align="center" width="25%">
-
-**02**
-
-<br/>
-
-<img src="https://img.shields.io/badge/AI%20%2F%20ML-0E7490?style=flat-square" alt="AI and ML"/>
-
-Data science & machine learning
+<a href="https://jellocraft.vercel.app">Visit Jello AI Tools →</a>
 
 </td>
-<td align="center" width="25%">
+<td width="50%" valign="top">
 
-**03**
+### 🎯 TalentIQ AI
 
-<br/>
+An AI-powered career exploration concept focused on resume analysis and relevant opportunities.
 
-<img src="https://img.shields.io/badge/GEN%20AI-6D28D9?style=flat-square" alt="Generative AI"/>
+- Resume analysis workflow
+- Career and skill alignment
+- Job and internship discovery concept
 
-LLMs, RAG & AI agents
-
-</td>
-<td align="center" width="25%">
-
-**04**
-
-<br/>
-
-<img src="https://img.shields.io/badge/EMBEDDED-475569?style=flat-square" alt="Embedded AI"/>
-
-AI + electronics
+**Focus:** AI · Career technology · Web applications
 
 </td>
 </tr>
 </table>
 
-</div>
+## Learning & focus
 
-## <img src="https://img.shields.io/badge/05-CERTIFICATIONS-1E3A8A?style=flat-square" alt="Certifications"/>
+| Area | What I'm working on |
+|---|---|
+| AI / ML | Python, NumPy, Pandas, statistics, scikit-learn |
+| Generative AI | LLM APIs, prompt design, RAG and AI agents |
+| Software | Python, SQL, JavaScript and web application development |
+| Core ECE | Embedded systems, electronics and AI-enabled devices |
+| Problem solving | DSA fundamentals and consistent practice |
 
-<div align="center">
+## Certifications
 
-<img src="https://img.shields.io/badge/CISCO-Python-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Python"/>
-<img src="https://img.shields.io/badge/IBM-Web%20Development-1261FE?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Web Development"/>
-<img src="https://img.shields.io/badge/HP-Artificial%20Intelligence-0096D6?style=for-the-badge&logo=hp&logoColor=white" alt="HP Artificial Intelligence"/>
+- **Python** — Cisco
+- **Web Development** — IBM
+- **Artificial Intelligence** — HP
 
-</div>
-
-## <img src="https://img.shields.io/badge/06-GITHUB%20DASHBOARD-0E7490?style=flat-square" alt="GitHub dashboard"/>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rajeshs-dev&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=818CF8&text_color=DCE7F5&rank_icon=github" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeshs-dev&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=DCE7F5" alt="Top languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=rajeshs-dev&hide_border=true&background=0B1220&ring=22D3EE&fire=818CF8&currStreakLabel=22D3EE&sideLabels=DCE7F5&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak"/>
-
-<br/><br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajeshs-dev&bg_color=0B1220&color=CBD5E1&line=06B6D4&point=818CF8&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-
-</div>
-
-## <img src="https://img.shields.io/badge/07-CONNECT%20WITH%20ME-1E3A8A?style=flat-square" alt="Connect with me"/>
+## GitHub activity
 
 <div align="center">
 
-**Have an idea, opportunity, or project to discuss? Let's connect.**
-
-<a href="https://www.linkedin.com/in/rajeshatdev"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://rajeshatdev.vercel.app"><img src="https://img.shields.io/badge/MY%20PORTFOLIO-VISIT-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/rajeshs-dev"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-334155?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rajeshs-dev&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=818CF8&text_color=DCE7F5&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeshs-dev&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=DCE7F5" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:020617&height=130&section=footer" alt="Profile footer"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=rajeshs-dev&hide_border=true&background=0B1220&ring=22D3EE&fire=818CF8&currStreakLabel=22D3EE&sideLabels=DCE7F5&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
 
-*<span style="color:#22D3EE">Learn.</span> Build. Innovate.*
+<br/><br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajeshs-dev&bg_color=0B1220&color=CBD5E1&line=06B6D4&point=818CF8&area=true&hide_border=true" alt="GitHub contribution graph"/>
+
+</div>
+
+## Let's connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/rajeshatdev"><img src="https://img.shields.io/badge/LinkedIn-Rajesh%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://rajeshatdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rajeshatdev.vercel.app-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/rajeshs-dev"><img src="https://img.shields.io/badge/GitHub-rajeshs--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/><br/>
+
+**Let's build something intelligent together.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0891B2,50:1D4ED8,100:020617" width="100%" alt="Footer"/>
 
 </div>
