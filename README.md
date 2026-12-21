@@ -173,5 +173,12 @@ Open to learning, collaboration, and meaningful opportunities.
 **STAY CURIOUS · BUILD BOLDLY · KEEP SHIPPING**
 
 <img src="assets/neural-banner.svg" width="100%" alt="Neon AI particle network footer"/>
+## Internship
+
+This project was built during the remote [generative AI internship](https://www.skill-me-intern.in/internships/generative-ai?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe generative AI internship](https://img.shields.io/static/v1?label=SkillMe&message=generative%20AI%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=3420)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=3420
 
 </div>
