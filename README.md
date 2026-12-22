@@ -1,7 +1,7 @@
 <!-- RAJESH S | NEON AURORA PROFILE -->
 <div align="center">
 
-<img src="assets/neural-banner.svg" width="100%" alt="Rajesh S — animated neon AI particle network banner"/>
+<img src="assets/neural-banner.svg" width="100%" alt="Rajesh Soundharajan — animated neon AI particle network banner"/>
 
 ### ✦ AI / ML ENGINEER IN PROGRESS &nbsp;·&nbsp; GENERATIVE AI BUILDER &nbsp;·&nbsp; ECE UNDERGRADUATE
 
@@ -21,7 +21,7 @@
 
 ## <img src="https://img.shields.io/badge/01-ABOUT-2563EB?style=flat-square" alt="01 About"/>
 
-I'm **Rajesh S**, an Electronics and Communication Engineering undergraduate at **IFET College of Engineering** (2023–2029). I enjoy building useful applications, experimenting with AI, and exploring how intelligent software can connect with the physical world.
+I'm **Rajesh Soundharajan**, an Electronics and Communication Engineering undergraduate at **IFET College of Engineering** (2023–2029). I enjoy building useful applications, experimenting with AI, and exploring how intelligent software can connect with the physical world.
 
 | <img src="https://img.shields.io/badge/INTERESTS-06B6D4?style=flat-square" alt="Interests"/> | <img src="https://img.shields.io/badge/APPROACH-8B5CF6?style=flat-square" alt="Approach"/> |
 |:--|:--|
